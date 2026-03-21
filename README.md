@@ -10,8 +10,8 @@ Tomato is one of the most cultivated crops in Africa. Diseases can devaste harve
 
 ## How It Works
 
-📸 Upload a tomato leaf image
-🤖 Model Analyses visual patterns
-🔬 Disease class identified
-💊 Treatment recommendation given
+📸 Upload a tomato leaf image >>>
+🤖 Model Analyses visual patterns>>>
+🔬 Disease class identified>>>
+💊 Treatment recommendation given>>>
 
